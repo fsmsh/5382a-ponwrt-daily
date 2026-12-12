@@ -26,7 +26,7 @@ on:
           - 不使用缓存
 
 env:
-  REPO_URL: https://github.com/pbs05/ponwrt
+  REPO_URL: https://github.com/wuziwei/ponwrt-AN7581
   REPO_BRANCH: master
   TZ: Asia/Shanghai
   GH_REPO: ${{ github.repository }}
