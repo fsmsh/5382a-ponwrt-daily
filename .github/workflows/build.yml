@@ -36,7 +36,7 @@ on:
         default: 1
 
 env:
-  REPO_URL: https://github.com/pbs05/ponwrt
+  REPO_URL: https://github.com/wuziwei/ponwrt-AN7581
   REPO_BRANCH: master
   FEEDS_CONF: feeds.conf.default
   DIY_P1_SH: diy-part1.sh
@@ -214,6 +214,7 @@ jobs:
         grep -q '^CONFIG_TARGET_DEVICE_airoha_an7581_DEVICE_fiberhome_hg5382a=y' .config
         grep -q '^CONFIG_PACKAGE_luci-app-airoha-npu=y' .config
         grep -q '^CONFIG_PACKAGE_openssh-sftp-server=y' .config
+        grep -q '^CONFIG_PACKAGE_luci-app-iptv=y' .config
         ! grep -q '^CONFIG_PACKAGE_luci-app-upnp=y' .config
       
     - name: Setup SSH session
